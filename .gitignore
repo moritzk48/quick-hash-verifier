@@ -1,0 +1,12 @@
+# moritzk48 local ignores (474e14)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.coverage
+*.log
